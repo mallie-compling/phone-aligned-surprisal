@@ -1,0 +1,6 @@
+data/*
+!data/manifest.csv
+models/
+results/
+figures/
+__pycache__/
